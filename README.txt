@@ -1,0 +1,2 @@
+SafeHer cloud build
+Extract this ZIP. Upload app, build.gradle, settings.gradle and .github to the root of a new GitHub repository. If .github was omitted, create .github/workflows/build-apk.yml manually using the included workflow content. Commit to the default branch. Open Actions > Build SafeHer APK > Run workflow. On successful completion, download the SafeHer-APK artifact and extract SafeHer.apk. This is a debug APK. Cloud build and device testing are pending. Do not use an untested app for real emergencies.
